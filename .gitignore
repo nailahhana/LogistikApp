@@ -1,0 +1,24 @@
+# NetBeans build output
+build/
+dist/
+
+# NetBeans private config
+nbproject/private/
+
+# NetBeans cache
+nbproject/private/cache/
+
+# Compiled Java classes
+*.class
+
+# JAR files (generated)
+*.jar
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+*.iml
+.idea/
